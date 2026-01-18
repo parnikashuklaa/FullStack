@@ -1,0 +1,34 @@
+body{
+    font-family: 'Times New Roman', 
+    style="font-family:'Times New Roman'; color:red";
+    font-style: italic;
+    text-decoration-color: #ccc4e2 ;
+    background-color: rgb(255, 134, 208);
+}
+h1{
+    text-align: center;
+    text-decoration-color: #ccc4e2 ;
+}
+form{
+    width: 400px;
+    margin:auto;
+    background-color: rgb(255, 201, 234);
+    padding: 20px;
+    border-radius: 8px;
+}
+label{
+    display: block;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+input[type="Submit"] {
+    background-color: #fbb9ffed;
+    color: #4e20ccce;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
